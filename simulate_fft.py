@@ -1,6 +1,3 @@
-"""Розділ 3: симуляція паралельного ШПФ на P вузлах з відмовами каналів за потоком Пуассона.
-Запуск:  python3 simulate_fft.py          (потрібні topology_analysis.py, routing.py поруч)
-Усі часові величини -- умовні одиниці моделі (t_s, t_w, t_c), а не вимірювання на реальному обладнанні."""
 import math, random, statistics as st, sys
 import numpy as np
 import networkx as nx
